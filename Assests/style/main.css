@@ -1,0 +1,118 @@
+  .navbar{
+        background-color: turquoise;
+        padding: 15px 30px;
+        border-radius: 30px;
+        margin-bottom: 30px;
+    }
+.nav-menu{
+    background-color: darksalmon;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap:60px;
+    align-items: center;
+
+}
+.nav-link{
+    color:white;
+    text-decoration: none;
+    font-family: fantasy;
+    font-size: 40px;
+}
+.nav-link:hover{
+    background-color: red;
+    color: goldenrod;
+    padding: 30px 50px;
+    border-radius: 20px  ;
+}
+.signup-btn{
+     color:white;
+    text-decoration: none;
+    font-family: fantasy;
+    font-size: 40px;
+    background-color: green;
+    text-decoration: none;
+    border-radius: 20px;
+}
+.signup-btn:hover{
+    background-color: red;
+    color: yellow;
+    padding: 30px 50px;
+    border-radius: 20px;
+    border:none;
+    cursor: pointer;
+}
+main{
+    background-color: red;
+    color: chartreuse;
+    padding: 30px;
+    margin: 20px auto;
+    border-radius: 20px;
+    /*max-width: 1200px;*/
+    }
+h1{
+    background-color: white;
+    text-align: center;
+    text-decoration: underline;
+}
+.hero-image{
+    background-image: url("student-849825_1280.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 240px;
+    border-radius: 9px;
+    margin-bottom: 40px;
+}
+.hero-text{
+    color: cyan;
+    text-align: center;
+    font-size: 30px;
+    font-weight: bolder;
+    position: relative;
+    top: 50%;
+}
+.content{
+    background-color: lightpink;
+    margin-bottom: 20px;
+    color:cyan;
+    border-radius: 20px;
+    padding: 40px;
+
+}
+.content h1{
+    background-color: seashell;
+    color: salmon;
+    font-family: arial;
+    font-weight: bolder;
+    border-bottom: 2px solid black;
+    text-decoration: none;
+}
+iframe{
+    width:100%;
+    margin-bottom: 40px;
+}
+footer{
+    color: salmon;
+}
+.youtube{
+    display: flex;
+    padding: 50px;
+    gap: 50px;
+    align-items:center;
+    margin-left: 20px;
+}
+.about-us{
+    background-color: aliceblue;
+}
+.about{
+    color: aquamarine;
+    background-color: coral;
+}
+.bigsection{
+    background-color: darkorchid;
+}
+.small-sec{
+    background-color: deeppink;
+    padding: 50px;
+    border-radius: 20px;
+}
